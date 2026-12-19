@@ -14,7 +14,7 @@ categories:
 
 source:
   # renovate:datasource=github-tags
-  id: pkg:github/indika-dev/repackage-sbt@2.6.2026121700
+  id: pkg:github/indika-dev/repackage-sbt@2.6.2026121900
   asset:
     file: VMware.vscode-spring-boot.vsix
 
